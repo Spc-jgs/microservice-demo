@@ -1,0 +1,2 @@
+com.microservice.infrastructure.config.InfrastructureAutoConfiguration
+com.microservice.infrastructure.config.AsyncExecutorConfiguration

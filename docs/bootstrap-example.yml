@@ -1,0 +1,9 @@
+# 仅用于兼容历史项目的示例，不建议在 Spring Boot 3.4.x 新项目中启用
+spring:
+  application:
+    name: user-service
+  cloud:
+    nacos:
+      config:
+        server-addr: 127.0.0.1:8848
+        file-extension: yml
